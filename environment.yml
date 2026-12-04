@@ -1,0 +1,7 @@
+name: task2
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - snippy=4.6.0      # brings bwa, freebayes, minimap2, samtools, bcftools
+  - python>=3.9
