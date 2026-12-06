@@ -5,3 +5,4 @@ channels:
 dependencies:
   - snippy=4.6.0      # brings bwa, freebayes, minimap2, samtools, bcftools
   - python>=3.9
+  - matplotlib-base   # only for scripts/make_figures.py
